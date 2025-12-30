@@ -1,0 +1,8 @@
+# Ignore artifacts:
+build
+coverage
+
+.prettierrc
+.prettierrc.js
+.prettierrc.json
+prettier.config.js
